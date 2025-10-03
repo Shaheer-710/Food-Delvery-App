@@ -1,0 +1,38 @@
+.carousel-img {
+  height: 80vh; 
+  object-fit: cover;
+  filter: brightness(70%);
+  width: 100%;
+}
+
+.carousel-caption-custom {
+  margin-bottom: 250px;
+  text-align: center;
+  color: white;
+}
+
+.carousel-title {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.carousel-subtitle {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.carousel-btn {
+  background: transparent;
+  border: 2px solid white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background: white;
+  color: #c9a28a;
+}

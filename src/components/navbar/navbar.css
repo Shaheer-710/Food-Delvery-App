@@ -1,0 +1,59 @@
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #c9a28a; 
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+  letter-spacing: 2px;
+}
+.logo span {
+  font-weight: lighter;
+}
+
+/* Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links li a:hover {
+  color: yellow;
+}
+
+.reservation-btn {
+  background: transparent;
+  border: 2px solid white;
+  padding: 8px 18px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.reservation-btn:hover {
+  background-color: white;
+  color: #c9a28a;
+}

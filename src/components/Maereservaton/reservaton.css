@@ -1,0 +1,181 @@
+.reservation-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #fff9e6 0%, #ffe6cc 100%);
+  min-height: 100vh;
+}
+
+.reservation-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  padding: 50px;
+  box-shadow: 0 10px 30px rgba(255, 165, 0, 0.1);
+  border: 2px solid #ffd699;
+}
+
+.reservation-title {
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #d35400;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-family: 'Arial', sans-serif;
+}
+
+.reservation-subtitle {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #666;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-label {
+  font-weight: 700;
+  color: #d35400;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.radio-label:hover {
+  color: #d35400;
+}
+
+.radio-input {
+  display: none;
+}
+
+.radio-custom {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ffa500;
+  border-radius: 50%;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.radio-input:checked + .radio-custom {
+  background: #ffa500;
+  border-color: #ffa500;
+}
+
+.radio-input:checked + .radio-custom::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  padding: 15px;
+  border: 2px solid #ffd699;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #fff9e6;
+  font-family: inherit;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #ffa500;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(255, 165, 0, 0.1);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.reservation-submit-btn {
+  background: linear-gradient(135deg, #ffa500, #ff8c00);
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.reservation-submit-btn:hover {
+  background: linear-gradient(135deg, #ff8c00, #e67e22);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 140, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reservation-container {
+    padding: 30px 20px;
+    margin: 20px;
+  }
+
+  .reservation-title {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .radio-group {
+    gap: 15px;
+  }
+}
